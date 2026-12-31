@@ -3,3 +3,4 @@ data_set_performance.xlsx
 archive
 
 /.quarto/
+**/*.quarto_ipynb

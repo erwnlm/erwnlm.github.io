@@ -456,7 +456,7 @@ https://doi.org/10.1021/acs.jpcc.7b07872" target="_blank">Role of Coordination N
 19946
 </li>
 <div id="image-container">
-  <img id="hover-image" src="images/TOC/Ref9.png" alt="Hover Image" style="display: block; margin: 0 auto;">
+  <img id="hover-image" src="images/TOC/Ref4.png" alt="Hover Image" style="display: block; margin: 0 auto;">
 </div>
 <!-- NEXT REF -->
 <li id="hover-text">

@@ -45,6 +45,25 @@ a:visited {
   border-radius: 6px;
 }
 
+ol[reversed] {
+  padding-left: 2.5rem;
+}
+
+ol[reversed] > li {
+  padding: 1.15rem 1rem 1.15rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  color: black;
+}
+
+ol[reversed] > li::marker {
+  color: var(--accent);
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+}
+
+ol[reversed] > li a {
+  font-weight: 600;
+}
 
 
 .img-round:hover {

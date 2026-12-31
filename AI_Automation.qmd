@@ -1,0 +1,103 @@
+---
+title: "Automation & AI"
+---
+<style>
+  .quarto-title {
+    display: none;
+  }
+  a:link{
+    text-decoration:none;
+   -webkit-text-decoration:none;
+  }
+  a:link:hover {
+    color:black;
+  }
+</style>
+
+# 
+
+<style>
+  .img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+    ol{
+    text-align: justify;
+  }
+</style>
+
+<ol>
+
+## Closed-Loop Automation and AI for Catalyst Discovery
+Automated high-throughput experimentation (HTE) is used to perform multiple experiments simultaneously, thereby increasing experimental throughput. Artificial intelligence (AI) is used to propose the ideal experiments to run. Combining automated HTE with AI to perform closed-loop optimizations allow to speed up catalyst discovery. 
+
+
+
+![Closed-Loop Optimization](images\Plots\ClosedLoop.gif){width=75% fig-align="center"}
+
+#### Case Study of Bayesian Batch Optimization Strategies for Heterogeneous Catalysts in CO2 Hydrogenation
+
+  A case study on four Bayesian optimization (BO) strategies to optimize catalyst compositions for the hydrogenation of CO2 to MeOH was performed. For each BO strategy, 48 catalysts were synthesized by co-precipitation, utilizing an automated synthesis platform, and evaluated in high-throughput fixed-bed reactors over seven iteration tasks. The composition space comprised up to four metallic elements selected from a pool of nine. Although all BO strategies identified competitive catalyst formulations, most optimization trajectories rapidly converged toward distinct local high-performing regions that were strongly influenced by the initial random design. This case study provides practical insights into the limitations of BO for batch catalyst optimization and highlights their strong dependence on the initial random design, parameter space definition, and batch execution strategy.
+
+
+<iframe src="images\Plots\ACSCatal1.html" width="100%" height="650" style="border:none;"></iframe>
+<iframe src="images\Plots\ACSCatal2.html" width="100%" height="650" style="border:none;"></iframe>
+<li>
+<strong>E. Lam</strong>, K. Shariat, L. Chevalier, G. Draznieks, S. Sussex, R. De Santi, S. Brugger, T. Gradinger, Y. Hou, H. Frey, M. Mutny, A. Krause, C. Copéret, P. Laveille
+<a rel="noreferrer noopener" href="
+https://doi.org/10.1021/acscatal.6c02731" data-type="URL" data-id="
+https://doi.org/10.1021/acscatal.6c02731" target="_blank">Case Study of Bayesian Batch Optimization Strategies for Heterogeneous Catalysts in CO2 Hydrogenation</a>. 
+<em>ACS Catal.</em>, 
+<b>2026</b>, 
+<em>16</em>, 
+18986–19000
+</li>
+
+<br><br>
+
+#### Accelerated Exploration of Heterogeneous CO2 Hydrogenation Catalysts by Bayesian-optimized High-throughput and Automated Experimentation
+
+A closed-loop data-driven approach was used to optimize catalyst compositions for the direct transformation of carbon dioxide (CO2) into MeOH by combining Bayesian optimization (BO), automated synthesis, and high-throughput catalytic performance evaluation in fixed-bed reactors. The BO algorithm optimized multiple objectives simultaneously considering multiple experimental variables. Between the first and fifth catalyst generation, the average methanol formation rates have been multiplied by 12.6. The best catalyst of the study shows an optimized composition of 1.85 wt% Cu, 0.69 wt% Zn, and 0.05 wt% Ce supported on ZrO2. 
+
+<iframe src="images\Plots\ChemCatal.html" width="100%" height="650" style="border:none;"></iframe>
+
+
+
+<!-- NEXT REF -->
+<li>
+A. Ramirez, <strong>E. Lam</strong>, D. P. Gutierrez, Y. Hou, H. Tribukait, L. M. Roch, C. Copéret, P. Laveille 
+<a rel="noreferrer noopener" href="
+https://www.sciencedirect.com/science/article/pii/S266710932300489X" data-type="URL" data-id="
+https://www.sciencedirect.com/science/article/pii/S266710932300489X" target="_blank">Accelerated exploration of heterogeneous CO2 hydrogenation catalysts by Bayesian-optimized high-throughput and automated experimentation</a>. 
+<em>Chem Catal.</em>, 
+<b>2024</b>, 
+<em> 4</em>, 
+100888
+</li>
+
+
+
+
+
+
+## Data Management and Analysis
+
+Data management and analysis following Findable, Accessible, Interoperable and Reusable (FAIR) principles requires the implementation of transparent and standardized data workflows. Scripts automatically upload raw data generated from individual instruments to a central database (e.g. openBIS). By combining the raw data with processing and analysis scripts, as well as providing instruction files on how to process them, streamlined and standardized data workflows can be achieved.
+
+
+
+![Data Management Workflow](images\Plots\DataManagement.gif){width=100% fig-align="center"}
+<li>
+<strong>E. Lam</strong>, T. Maury, S. Preiss, Y. Hou, H. Frey, C. Barillari, P. Laveille
+<a rel="noreferrer noopener" href="
+https://pubs.rsc.org/en/content/articlelanding/2025/dd/d4dd00350k" data-type="URL" data-id="
+https://pubs.rsc.org/en/content/articlelanding/2025/dd/d4dd00350k" target="_blank">General data management workflow to process tabular data in automated and high-throughput heterogeneous catalysis research</a>. 
+<em>Digital Discovery</em>, 
+<b>2025</b>, 
+<em>4</em>, 
+539-547
+</li>
+
+</ol>
