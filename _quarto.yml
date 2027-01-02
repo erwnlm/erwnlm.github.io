@@ -11,7 +11,7 @@ website:
     left:
       - CV.qmd
       - research.qmd
-      - AI_Automation.qmd
+      - Automation_AI.qmd
 #      - datavisualization.qmd
 #      - text: Project
 #        menu: 

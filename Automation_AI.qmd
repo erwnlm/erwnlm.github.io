@@ -31,21 +31,20 @@ title: "Automation & AI"
 <ol>
 
 ## Closed-Loop Automation and AI for Catalyst Discovery
-Automated high-throughput experimentation (HTE) is used to perform multiple experiments simultaneously, thereby increasing experimental throughput. Artificial intelligence (AI) is used to propose the ideal experiments to run. Combining automated HTE with AI to perform closed-loop optimizations allow to speed up catalyst discovery. 
+Automated high-throughput experimentation (HTE) is used to perform multiple experiments simultaneously, thereby increasing experimental throughput. Artificial intelligence (AI) is used to propose the ideal experiments to run. Combining automated HTE with AI to perform closed-loop optimizations allows catalyst discovery to be accelerated. 
 
 
-
-![Closed-Loop Optimization](images\Plots\ClosedLoop.gif){width=75% fig-align="center"}
+![Closed-Loop Optimization](images/Plots/ClosedLoop.gif){width=75% fig-align="center"}
 
 #### Case Study of Bayesian Batch Optimization Strategies for Heterogeneous Catalysts in CO2 Hydrogenation
 
-  A case study on four Bayesian optimization (BO) strategies to optimize catalyst compositions for the hydrogenation of CO2 to MeOH was performed. For each BO strategy, 48 catalysts were synthesized by co-precipitation, utilizing an automated synthesis platform, and evaluated in high-throughput fixed-bed reactors over seven iteration tasks. The composition space comprised up to four metallic elements selected from a pool of nine. Although all BO strategies identified competitive catalyst formulations, most optimization trajectories rapidly converged toward distinct local high-performing regions that were strongly influenced by the initial random design. This case study provides practical insights into the limitations of BO for batch catalyst optimization and highlights their strong dependence on the initial random design, parameter space definition, and batch execution strategy.
+  We compared four Bayesian optimization (BO) strategies to optimize catalyst compositions for  CO2 to MeOH hydrogenation performance. Catalysts consisted of up to four metallic elements in different ratios selected from a pool of nine. For each BO strategy, 48 co-preciptated catalysts were synthesized by co-precipitation, utilizing an automated synthesis platform, and evaluated in high-throughput fixed-bed reactors over seven iteration tasks. Although all BO strategies identified competitive catalyst formulations, most optimization trajectories rapidly converged toward distinct local high-performing regions that were strongly influenced by the initial random design. This study highlights the limitations of BO for batch catalyst optimization and their strong dependence on the initial random design, parameter space definition, and batch execution strategy.
 
 
-<iframe src="images\Plots\ACSCatal1.html" width="100%" height="650" style="border:none;"></iframe>
-<iframe src="images\Plots\ACSCatal2.html" width="100%" height="650" style="border:none;"></iframe>
+<iframe src="images/Plots/ACSCatal1.html" width="100%" height="650" style="border:none;"></iframe>
+<iframe src="images/Plots/ACSCatal2.html" width="100%" height="650" style="border:none;"></iframe>
 <li>
-<strong>E. Lam</strong>, K. Shariat, L. Chevalier, G. Draznieks, S. Sussex, R. De Santi, S. Brugger, T. Gradinger, Y. Hou, H. Frey, M. Mutny, A. Krause, C. Copéret, P. Laveille
+<strong>E. Lam</strong>, K. Shariat, L. Chevalier, G. Draznieks, S. Sussex, R. De Santi, S. Brugger, T. Gradinger, Y. Hou, H. Frey, M. Mutny, A. Krause, C. Copéret, P. Laveille
 <a rel="noreferrer noopener" href="
 https://doi.org/10.1021/acscatal.6c02731" data-type="URL" data-id="
 https://doi.org/10.1021/acscatal.6c02731" target="_blank">Case Study of Bayesian Batch Optimization Strategies for Heterogeneous Catalysts in CO2 Hydrogenation</a>. 
@@ -59,9 +58,9 @@ https://doi.org/10.1021/acscatal.6c02731" target="_blank">Case Study of Bayesian
 
 #### Accelerated Exploration of Heterogeneous CO2 Hydrogenation Catalysts by Bayesian-optimized High-throughput and Automated Experimentation
 
-A closed-loop data-driven approach was used to optimize catalyst compositions for the direct transformation of carbon dioxide (CO2) into MeOH by combining Bayesian optimization (BO), automated synthesis, and high-throughput catalytic performance evaluation in fixed-bed reactors. The BO algorithm optimized multiple objectives simultaneously considering multiple experimental variables. Between the first and fifth catalyst generation, the average methanol formation rates have been multiplied by 12.6. The best catalyst of the study shows an optimized composition of 1.85 wt% Cu, 0.69 wt% Zn, and 0.05 wt% Ce supported on ZrO2. 
+A closed-loop data-driven approach was used to optimize catalyst compositions for the hydrogenation  of CO2 into MeOH by combining Bayesian optimization (BO), automated synthesis, and high-throughput catalytic performance evaluation in fixed-bed reactors. The BO algorithm optimized multiple objectives simultaneously considering multiple experimental variables. Between the first and fifth catalyst generation, the average methanol formation rates have been multiplied by 12.6. The best catalyst of the study shows an optimized composition of 1.85 wt% Cu, 0.69 wt% Zn, and 0.05 wt% Ce supported on ZrO2. 
 
-<iframe src="images\Plots\ChemCatal.html" width="100%" height="650" style="border:none;"></iframe>
+<iframe src="images/Plots/ChemCatal.html" width="100%" height="650" style="border:none;"></iframe>
 
 
 
@@ -88,7 +87,8 @@ Data management and analysis following Findable, Accessible, Interoperable and R
 
 
 
-![Data Management Workflow](images\Plots\DataManagement.gif){width=100% fig-align="center"}
+
+![Data Management Workflow](images/Plots/DataManagement.gif){width=100% fig-align="center"}
 <li>
 <strong>E. Lam</strong>, T. Maury, S. Preiss, Y. Hou, H. Frey, C. Barillari, P. Laveille
 <a rel="noreferrer noopener" href="
